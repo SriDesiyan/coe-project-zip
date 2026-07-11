@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Trained Models & Downloads
+*.pth
+*.pt
+yolov8n.pt
+yolov8s.pt
+
+# Model Checkpoints
+training_output/
+train-new/
+
+# Inference & Analytics Outputs
+inference_output/
+analytics_output/
+
+# Large Data & Labeled Datasets
+unlabeled/
+unlabeled-2/
+labelled/
+similarity-output/
+similarity-output2/
+waiter-sample/
+server-sample/
+bow-server-sample/
+# Video Files
+*.mp4
+*.avi
+*.mov
+
+# Image Files
+*.jpeg
+*.jpg
+*.png
+*.bmp
+*.tiff
+*.gif
+
+# Logs
+*.log
